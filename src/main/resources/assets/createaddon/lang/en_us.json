@@ -1,0 +1,23 @@
+{
+  "itemGroup.createaddon.cableways": "Create Addon: Cableways",
+  "block.createaddon.line_anchor": "Line Anchor",
+  "block.createaddon.line_terminal": "Line Terminal",
+  "block.createaddon.cable": "Cable",
+  "block.createaddon.support": "Support",
+  "block.createaddon.roller": "Roller",
+  "block.createaddon.drive": "Drive",
+  "block.createaddon.control_panel": "Control Panel",
+  "block.createaddon.emergency_stop": "Emergency Stop",
+  "block.createaddon.station_platform": "Station Platform",
+  "block.createaddon.cabin_mount": "Cabin Mount",
+  "block.createaddon.cabin_frame": "Cabin Frame",
+  "block.createaddon.cabin_panel": "Cabin Panel",
+  "block.createaddon.cabin_glass": "Cabin Glass",
+  "block.createaddon.cabin_light": "Cabin Light",
+  "block.createaddon.cargo_mount": "Cargo Mount",
+  "block.createaddon.cargo_container": "Cargo Container",
+  "item.createaddon.line_connector": "Line Connector",
+  "item.createaddon.cable_spool": "Cable Spool",
+  "item.createaddon.cabin_builder": "Cabin Builder",
+  "item.createaddon.station_marker": "Station Marker"
+}
