@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="createaddon"
+version="${file.jarVersion}"
+displayName="Create Addon"
+authors="Kamil"
+description='''An addon for Create, with new kinetic machines and components.'''
+
+[[dependencies.createaddon]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.createaddon]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.createaddon]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1.0)"
+ordering="AFTER"
+side="BOTH"
