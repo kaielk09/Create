@@ -18,3 +18,7 @@ Install JDK 21 and run `gradle build`. The mod JAR is in `build/libs`.
 - NeoForge 21.1.266
 - Create 6.0.10-280
 - Java 21
+
+
+## Cabin Builder redesign
+The cabin workflow is being redesigned around a virtual inventory-based blueprint editor and a dedicated Cabin Launch Panel. Requirements and implementation stages are documented in `CABIN_BUILDER_SPEC.md`; these mechanics are not yet implemented/tested.
