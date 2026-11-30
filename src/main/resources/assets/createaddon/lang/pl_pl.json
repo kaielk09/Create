@@ -39,5 +39,7 @@
   "tooltip.createaddon.line_connector": "ŁĄCZNIK • Narzędzie do wybierania końców trasy. Funkcja łączenia nie jest jeszcze zaimplementowana.",
   "tooltip.createaddon.cable_spool": "SZPULA • Item materiału liny do przyszłego budowania trasy. Nie zużywa jeszcze materiału.",
   "tooltip.createaddon.cabin_builder": "KONSTRUKTOR WAGONIKÓW • Przedmiot do projektowania kabiny w wirtualnym edytorze. GUI jest planowane; aktualnie item nie otwiera edytora.",
-  "tooltip.createaddon.station_marker": "ZNAK STACJI • Dekoracyjny znacznik; nazwy stacji i przystanki nie są jeszcze wdrożone."
+  "tooltip.createaddon.station_marker": "ZNAK STACJI • Dekoracyjny znacznik; nazwy stacji i przystanki nie są jeszcze wdrożone.",
+  "item.createaddon.cableway_cabin": "Wagonik kolejki linowej",
+  "block.createaddon.cabin_launch_panel": "Panel uruchamiania wagonika"
 }
