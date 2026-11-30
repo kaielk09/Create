@@ -18,7 +18,7 @@
   "block.createaddon.cargo_container": "Kontener transportowy",
   "item.createaddon.line_connector": "Łącznik trasy",
   "item.createaddon.cable_spool": "Szpula liny",
-  "item.createaddon.cabin_builder": "Zestaw budowy kabiny",
+  "item.createaddon.cabin_builder": "Konstruktor wagoników",
   "item.createaddon.station_marker": "Tabliczka stacji",
   "tooltip.createaddon.line_anchor": "KOTWA TRASY • Element końcowy przyszłej linii. Ustaw dwie kotwy w wybranych punktach. Łączenie i budowa linii są jeszcze w trakcie implementacji.",
   "tooltip.createaddon.line_terminal": "GŁOWICA • Metalowy osprzęt kotwy. Detal do wykończenia masywnej konstrukcji stacji lub podpory.",
@@ -36,8 +36,8 @@
   "tooltip.createaddon.cabin_light": "LAMPKA • Blok świeci mocno, aby rozjaśnić wnętrze kabiny.",
   "tooltip.createaddon.cargo_mount": "MOCOWANIE • Element do budowy własnego wózka lub platformy cargo.",
   "tooltip.createaddon.cargo_container": "KONTENER • Czerwony panelowany kontener jako element własnego transportu towarów.",
-  "tooltip.createaddon.line_connector": "ŁĄCZNIK • Narzędzie planowane do wskazania pierwszej i drugiej kotwy trasy. Funkcja linkowania jeszcze nie działa.",
-  "tooltip.createaddon.cable_spool": "SZPULA • Ikona materiału liny. Nie zużywa się jeszcze przy budowie linii.",
-  "tooltip.createaddon.cabin_builder": "KONSTRUKTOR • Przedmiot koncepcyjny do konfiguracji własnej kabiny; składanie kabin nie jest zaimplementowane.",
-  "tooltip.createaddon.station_marker": "ZNAK STACJI • Dekoracyjny znacznik do oznaczania nazw przystanków."
+  "tooltip.createaddon.line_connector": "ŁĄCZNIK • Narzędzie do wybierania końców trasy. Funkcja łączenia nie jest jeszcze zaimplementowana.",
+  "tooltip.createaddon.cable_spool": "SZPULA • Item materiału liny do przyszłego budowania trasy. Nie zużywa jeszcze materiału.",
+  "tooltip.createaddon.cabin_builder": "KONSTRUKTOR WAGONIKÓW • Przedmiot do projektowania kabiny w wirtualnym edytorze. GUI jest planowane; aktualnie item nie otwiera edytora.",
+  "tooltip.createaddon.station_marker": "ZNAK STACJI • Dekoracyjny znacznik; nazwy stacji i przystanki nie są jeszcze wdrożone."
 }
