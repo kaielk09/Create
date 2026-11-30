@@ -5,7 +5,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import pl.kamil.createaddon.cableway.CablewaySpeedController;
-import pl.kamil.createaddon.registry.ModBlockEntities;
 
 /**
  * Receives real Create kinetic RPM and converts it into a smoothed cable speed.
