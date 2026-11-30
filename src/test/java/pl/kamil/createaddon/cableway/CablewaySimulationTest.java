@@ -71,6 +71,8 @@ class CablewaySimulationTest {
 
         assertTrue(line.addCabin(cabin, 0));
         assertFalse(line.addCabin(cabin, 0.5));
+        assertFalse(line.addCabin(UUID.randomUUID(), Double.NaN));
+        assertTrue(line.addCabin(UUID.randomUUID(), 1.5));
         line.start(60);
 
         Map<UUID, CablewayLineController.CabinSnapshot> snapshot = line.tick();
