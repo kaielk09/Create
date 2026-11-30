@@ -22,14 +22,14 @@ blocks_source = (JAVA / "ModBlocks.java").read_text(encoding="utf-8")
 items_source = (JAVA / "ModItems.java").read_text(encoding="utf-8")
 
 block_fields = dict(re.findall(
-    r"DeferredBlock<[^>]+>\\s+([A-Z0-9_]+)\\s*=\\s*BLOCKS\\.register\\(\\s*\"([^\"]+)\"",
+    r"DeferredBlock<[^>]+>\s+([A-Z0-9_]+)\s*=\s*BLOCKS\.register\(\s*\"([^\"]+)\"",
     blocks_source
 ))
 if not block_fields:
     errors.append("Could not discover registered blocks in ModBlocks.java")
 
 block_item_fields = re.findall(
-    r"registerSimpleBlockItem\\(ModBlocks\\.([A-Z0-9_]+)\\)",
+    r"registerSimpleBlockItem\(ModBlocks\.([A-Z0-9_]+)\)",
     items_source
 )
 block_items = [block_fields[field] for field in block_item_fields if field in block_fields]
@@ -38,7 +38,7 @@ for field in block_item_fields:
         errors.append(f"Block item references unknown ModBlocks field: {field}")
 
 standalone_items = re.findall(
-    r"ITEMS\\.register\\(\\s*\"([^\"]+)\"",
+    r"ITEMS\.register\(\s*\"([^\"]+)\"",
     items_source
 )
 all_items = sorted(set(block_items + standalone_items))
@@ -84,7 +84,7 @@ for model_path in (ASSETS / "models").rglob("*.json"):
 for texture_path in (ASSETS / "textures").rglob("*.png"):
     try:
         data = texture_path.read_bytes()
-        if data[:8] != b"\\x89PNG\\r\\n\\x1a\\n":
+        if data[:8] != b"\x89PNG\r\n\x1a\n":
             errors.append(f"Invalid PNG signature: {texture_path.relative_to(ROOT)}")
             continue
         width, height = struct.unpack(">II", data[16:24])
@@ -94,7 +94,7 @@ for texture_path in (ASSETS / "textures").rglob("*.png"):
         errors.append(f"Cannot read texture {texture_path.relative_to(ROOT)}: {exc}")
 
 if errors:
-    print("\\n".join(f"ERROR: {error}" for error in errors))
+    print("\n".join(f"ERROR: {error}" for error in errors))
     sys.exit(1)
 
 print(f"Resource audit passed: {len(block_fields)} blocks, {len(all_items)} item models.")
