@@ -5,9 +5,9 @@ license="MIT"
 [[mods]]
 modId="createaddon"
 version="${file.jarVersion}"
-displayName="Create Addon"
+displayName="Create Cableways"
 authors="Kamil"
-description='''An addon for Create, with new kinetic machines and components.'''
+description='''An addon for Create, focused on cableway transport systems.'''
 
 [[dependencies.createaddon]]
 modId="neoforge"
