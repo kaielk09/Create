@@ -2,19 +2,18 @@
 
 Addon for Minecraft **1.21.1**, **NeoForge 21.1.266**, **Create 6.0.10-280**, Java 21.
 
-## Concept
-Build cableway routes in-world with two endpoint anchors, link them with a connector, and run player-built cabins on two parallel cables. Route target length is up to 900 blocks. Planned Create rotation input (RPM/SU) controls cabin movement, with direction, speed, stop, and emergency-stop controls. Stations, intermediate stops, supports, multiple cabins, and freight are planned.
+## Visual update
+This update adds original 16x16 pixel textures for steel, brushed copper, cable strands, high-visibility warning yellow, station materials, blue cabin panels/windows, bronze rollers, cargo-red panels, and light-panel trim. Block models are changed from full-cube placeholders to several custom shapes (anchor, tower/support, cable, drive, operator panel, emergency button, cabin frame, cargo mount, platform). Block item models now point to their corresponding block models; hand-held tools have separate generated icons using the new texture set.
 
-## Item descriptions
-All registered blocks and items receive localized tooltips in English and Polish in this update.
+## Current functionality status (honest)
+**Implemented in this update:** custom texture PNGs, model geometry, matching block/item model links, Polish/English names and descriptions, existing cabin light emissive setting (block emits light), and creative tab registration.
 
-## Current development status
-This is still an early scaffold. Tooltips/translations are included; cableway endpoint linking, cable rendering/geometry, cabin transport, station logic, cabin assembly, and Create kinetic integration are **not implemented or verified** yet. Items with those names are visual/concept blocks until mechanics are added.
+**Not implemented yet:** route-anchor linking with connector, actual cable generation and two parallel lines, cabin physics/movement, Create rotation/RPM/SU integration, functional operator controls and emergency stop, station stops, cabin spacing, cargo transport, and cabin auto-assembly. These blocks are build/decorative pieces only until those mechanics are implemented. Avoid treating the control panel or connector as working features yet.
 
 ## Build
-Install JDK 21, then run `gradle build`. The resulting mod JAR is placed in `build/libs`.
+Install JDK 21 and run `gradle build`. The mod JAR is in `build/libs`.
 
-## Dependencies
+## Versions
 - Minecraft 1.21.1
 - NeoForge 21.1.266
 - Create 6.0.10-280

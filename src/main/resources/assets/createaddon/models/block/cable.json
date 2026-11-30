@@ -1,1 +1,39 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/chain"}}
+{
+  "textures": {
+    "cable_strand": "createaddon:block/cable_strand"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        7,
+        7
+      ],
+      "to": [
+        16,
+        9,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cable_strand"
+        },
+        "south": {
+          "texture": "#cable_strand"
+        },
+        "east": {
+          "texture": "#cable_strand"
+        },
+        "west": {
+          "texture": "#cable_strand"
+        },
+        "up": {
+          "texture": "#cable_strand"
+        },
+        "down": {
+          "texture": "#cable_strand"
+        }
+      }
+    }
+  ]
+}

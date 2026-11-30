@@ -1,1 +1,39 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/light_blue_stained_glass"}}
+{
+  "textures": {
+    "window_trim": "createaddon:block/window_trim"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        16,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#window_trim"
+        },
+        "south": {
+          "texture": "#window_trim"
+        },
+        "east": {
+          "texture": "#window_trim"
+        },
+        "west": {
+          "texture": "#window_trim"
+        },
+        "up": {
+          "texture": "#window_trim"
+        },
+        "down": {
+          "texture": "#window_trim"
+        }
+      }
+    }
+  ]
+}

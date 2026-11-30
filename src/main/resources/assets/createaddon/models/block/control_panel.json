@@ -1,1 +1,138 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/target"}}
+{
+  "textures": {
+    "light_panel": "createaddon:block/light_panel",
+    "warning_yellow": "createaddon:block/warning_yellow",
+    "cabin_blue": "createaddon:block/cabin_blue",
+    "steel_dark": "createaddon:block/steel_dark"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        15,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light_panel"
+        },
+        "south": {
+          "texture": "#light_panel"
+        },
+        "east": {
+          "texture": "#light_panel"
+        },
+        "west": {
+          "texture": "#light_panel"
+        },
+        "up": {
+          "texture": "#light_panel"
+        },
+        "down": {
+          "texture": "#light_panel"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        3,
+        0
+      ],
+      "to": [
+        13,
+        7,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#warning_yellow"
+        },
+        "south": {
+          "texture": "#warning_yellow"
+        },
+        "east": {
+          "texture": "#warning_yellow"
+        },
+        "west": {
+          "texture": "#warning_yellow"
+        },
+        "up": {
+          "texture": "#warning_yellow"
+        },
+        "down": {
+          "texture": "#warning_yellow"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        9,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_blue"
+        },
+        "south": {
+          "texture": "#cabin_blue"
+        },
+        "east": {
+          "texture": "#cabin_blue"
+        },
+        "west": {
+          "texture": "#cabin_blue"
+        },
+        "up": {
+          "texture": "#cabin_blue"
+        },
+        "down": {
+          "texture": "#cabin_blue"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        13,
+        0
+      ],
+      "to": [
+        12,
+        14,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    }
+  ]
+}

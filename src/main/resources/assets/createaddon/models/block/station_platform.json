@@ -1,1 +1,103 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/polished_andesite"}}
+{
+  "textures": {
+    "station_tile": "createaddon:block/station_tile"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#station_tile"
+        },
+        "south": {
+          "texture": "#station_tile"
+        },
+        "east": {
+          "texture": "#station_tile"
+        },
+        "west": {
+          "texture": "#station_tile"
+        },
+        "up": {
+          "texture": "#station_tile"
+        },
+        "down": {
+          "texture": "#station_tile"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        5,
+        0
+      ],
+      "to": [
+        16,
+        6,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#station_tile"
+        },
+        "south": {
+          "texture": "#station_tile"
+        },
+        "east": {
+          "texture": "#station_tile"
+        },
+        "west": {
+          "texture": "#station_tile"
+        },
+        "up": {
+          "texture": "#station_tile"
+        },
+        "down": {
+          "texture": "#station_tile"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        5,
+        14
+      ],
+      "to": [
+        16,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#station_tile"
+        },
+        "south": {
+          "texture": "#station_tile"
+        },
+        "east": {
+          "texture": "#station_tile"
+        },
+        "west": {
+          "texture": "#station_tile"
+        },
+        "up": {
+          "texture": "#station_tile"
+        },
+        "down": {
+          "texture": "#station_tile"
+        }
+      }
+    }
+  ]
+}

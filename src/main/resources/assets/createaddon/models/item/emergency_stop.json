@@ -1,3 +1,1 @@
-{
-  "parent": "createaddon:block/emergency_stop"
-}
+{"parent":"createaddon:block/emergency_stop"}

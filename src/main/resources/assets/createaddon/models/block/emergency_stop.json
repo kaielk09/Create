@@ -1,1 +1,104 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/redstone_block"}}
+{
+  "textures": {
+    "warning_yellow": "createaddon:block/warning_yellow",
+    "cargo_red": "createaddon:block/cargo_red"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        6,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#warning_yellow"
+        },
+        "south": {
+          "texture": "#warning_yellow"
+        },
+        "east": {
+          "texture": "#warning_yellow"
+        },
+        "west": {
+          "texture": "#warning_yellow"
+        },
+        "up": {
+          "texture": "#warning_yellow"
+        },
+        "down": {
+          "texture": "#warning_yellow"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        6,
+        5
+      ],
+      "to": [
+        11,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cargo_red"
+        },
+        "south": {
+          "texture": "#cargo_red"
+        },
+        "east": {
+          "texture": "#cargo_red"
+        },
+        "west": {
+          "texture": "#cargo_red"
+        },
+        "up": {
+          "texture": "#cargo_red"
+        },
+        "down": {
+          "texture": "#cargo_red"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#warning_yellow"
+        },
+        "south": {
+          "texture": "#warning_yellow"
+        },
+        "east": {
+          "texture": "#warning_yellow"
+        },
+        "west": {
+          "texture": "#warning_yellow"
+        },
+        "up": {
+          "texture": "#warning_yellow"
+        },
+        "down": {
+          "texture": "#warning_yellow"
+        }
+      }
+    }
+  ]
+}

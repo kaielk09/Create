@@ -1,1 +1,39 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/sea_lantern"}}
+{
+  "textures": {
+    "light_panel": "createaddon:block/light_panel"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light_panel"
+        },
+        "south": {
+          "texture": "#light_panel"
+        },
+        "east": {
+          "texture": "#light_panel"
+        },
+        "west": {
+          "texture": "#light_panel"
+        },
+        "up": {
+          "texture": "#light_panel"
+        },
+        "down": {
+          "texture": "#light_panel"
+        }
+      }
+    }
+  ]
+}

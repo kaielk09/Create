@@ -1,1 +1,103 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/yellow_concrete"}}
+{
+  "textures": {
+    "cargo_red": "createaddon:block/cargo_red"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        1,
+        1
+      ],
+      "to": [
+        15,
+        15,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cargo_red"
+        },
+        "south": {
+          "texture": "#cargo_red"
+        },
+        "east": {
+          "texture": "#cargo_red"
+        },
+        "west": {
+          "texture": "#cargo_red"
+        },
+        "up": {
+          "texture": "#cargo_red"
+        },
+        "down": {
+          "texture": "#cargo_red"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cargo_red"
+        },
+        "south": {
+          "texture": "#cargo_red"
+        },
+        "east": {
+          "texture": "#cargo_red"
+        },
+        "west": {
+          "texture": "#cargo_red"
+        },
+        "up": {
+          "texture": "#cargo_red"
+        },
+        "down": {
+          "texture": "#cargo_red"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        15,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cargo_red"
+        },
+        "south": {
+          "texture": "#cargo_red"
+        },
+        "east": {
+          "texture": "#cargo_red"
+        },
+        "west": {
+          "texture": "#cargo_red"
+        },
+        "up": {
+          "texture": "#cargo_red"
+        },
+        "down": {
+          "texture": "#cargo_red"
+        }
+      }
+    }
+  ]
+}

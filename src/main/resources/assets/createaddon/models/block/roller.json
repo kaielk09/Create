@@ -1,1 +1,71 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/cut_copper"}}
+{
+  "textures": {
+    "roller_bronze": "createaddon:block/roller_bronze"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        5,
+        5
+      ],
+      "to": [
+        15,
+        11,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#roller_bronze"
+        },
+        "south": {
+          "texture": "#roller_bronze"
+        },
+        "east": {
+          "texture": "#roller_bronze"
+        },
+        "west": {
+          "texture": "#roller_bronze"
+        },
+        "up": {
+          "texture": "#roller_bronze"
+        },
+        "down": {
+          "texture": "#roller_bronze"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        3,
+        3
+      ],
+      "to": [
+        10,
+        13,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#roller_bronze"
+        },
+        "south": {
+          "texture": "#roller_bronze"
+        },
+        "east": {
+          "texture": "#roller_bronze"
+        },
+        "west": {
+          "texture": "#roller_bronze"
+        },
+        "up": {
+          "texture": "#roller_bronze"
+        },
+        "down": {
+          "texture": "#roller_bronze"
+        }
+      }
+    }
+  ]
+}

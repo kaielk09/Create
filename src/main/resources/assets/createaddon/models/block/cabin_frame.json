@@ -1,1 +1,167 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/copper_block"}}
+{
+  "textures": {
+    "copper_brushed": "createaddon:block/copper_brushed"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        3,
+        16,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper_brushed"
+        },
+        "south": {
+          "texture": "#copper_brushed"
+        },
+        "east": {
+          "texture": "#copper_brushed"
+        },
+        "west": {
+          "texture": "#copper_brushed"
+        },
+        "up": {
+          "texture": "#copper_brushed"
+        },
+        "down": {
+          "texture": "#copper_brushed"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper_brushed"
+        },
+        "south": {
+          "texture": "#copper_brushed"
+        },
+        "east": {
+          "texture": "#copper_brushed"
+        },
+        "west": {
+          "texture": "#copper_brushed"
+        },
+        "up": {
+          "texture": "#copper_brushed"
+        },
+        "down": {
+          "texture": "#copper_brushed"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        13
+      ],
+      "to": [
+        3,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper_brushed"
+        },
+        "south": {
+          "texture": "#copper_brushed"
+        },
+        "east": {
+          "texture": "#copper_brushed"
+        },
+        "west": {
+          "texture": "#copper_brushed"
+        },
+        "up": {
+          "texture": "#copper_brushed"
+        },
+        "down": {
+          "texture": "#copper_brushed"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        0,
+        13
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper_brushed"
+        },
+        "south": {
+          "texture": "#copper_brushed"
+        },
+        "east": {
+          "texture": "#copper_brushed"
+        },
+        "west": {
+          "texture": "#copper_brushed"
+        },
+        "up": {
+          "texture": "#copper_brushed"
+        },
+        "down": {
+          "texture": "#copper_brushed"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        13,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper_brushed"
+        },
+        "south": {
+          "texture": "#copper_brushed"
+        },
+        "east": {
+          "texture": "#copper_brushed"
+        },
+        "west": {
+          "texture": "#copper_brushed"
+        },
+        "up": {
+          "texture": "#copper_brushed"
+        },
+        "down": {
+          "texture": "#copper_brushed"
+        }
+      }
+    }
+  ]
+}

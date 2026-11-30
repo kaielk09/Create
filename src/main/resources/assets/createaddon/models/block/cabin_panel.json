@@ -1,1 +1,39 @@
-{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/gray_concrete"}}
+{
+  "textures": {
+    "cabin_blue": "createaddon:block/cabin_blue"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        16,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_blue"
+        },
+        "south": {
+          "texture": "#cabin_blue"
+        },
+        "east": {
+          "texture": "#cabin_blue"
+        },
+        "west": {
+          "texture": "#cabin_blue"
+        },
+        "up": {
+          "texture": "#cabin_blue"
+        },
+        "down": {
+          "texture": "#cabin_blue"
+        }
+      }
+    }
+  ]
+}
