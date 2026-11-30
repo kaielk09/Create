@@ -25,7 +25,7 @@
   "tooltip.createaddon.cable": "LINA • Smukły dekoracyjny model stalowej liny. Automatyczne rozciąganie liny pomiędzy kotwami nie jest jeszcze dostępne.",
   "tooltip.createaddon.support": "WIEŻA • Buduj z niej wysokie podpory, poprzeczki i przęsła. Model ma stalowy industrialny wygląd.",
   "tooltip.createaddon.roller": "ZESPÓŁ ROLEK • Detal koła prowadzącego linę nad podporami. Obecnie dekoracyjny blok.",
-  "tooltip.createaddon.drive": "STACJA NAPĘDOWA • Obudowa napędu kolejki. Podłączenie Create RPM/SU i napęd kabiny nie zostały jeszcze wdrożone.",
+  "tooltip.createaddon.drive": "STACJA NAPĘDOWA • Podłącz pionowy wał Create od góry lub dołu. Napęd odczytuje rzeczywiste RPM z Create i przelicza je na płynną prędkość liny; trasa i ruch wagoników nie są jeszcze podłączone.",
   "tooltip.createaddon.control_panel": "PANEL OPERATORA • Oznaczenia panelu sugerują kontrolę kierunku, start/stop i prędkości. Sterowanie nie jest jeszcze funkcjonalne.",
   "tooltip.createaddon.emergency_stop": "STOP AWARYJNY • Wyrazisty czerwony przycisk na żółtej podstawie. Aktualnie dekoracja; nie zatrzymuje jeszcze kabiny.",
   "tooltip.createaddon.station_platform": "PERON • Zbuduj platformę, krawędzie peronu i wejście do swojej stacji.",
