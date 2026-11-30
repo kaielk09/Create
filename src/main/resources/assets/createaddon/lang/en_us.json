@@ -38,8 +38,10 @@
   "tooltip.createaddon.cargo_container": "CONTAINER • Red paneled freight container for custom cargo builds.",
   "tooltip.createaddon.line_connector": "CONNECTOR • Route endpoint selection tool. Linking functionality is not implemented yet.",
   "tooltip.createaddon.cable_spool": "SPOOL • Cable material item for future route construction. No material is consumed yet.",
-  "tooltip.createaddon.cabin_builder": "CABLEWAY BUILDER • Opens the virtual cabin blueprint editor (GUI planned; item currently uses its registered placeholder behavior).",
+  "tooltip.createaddon.cabin_builder": "CABLEWAY BUILDER • Right-click to open the blueprint editor. This is a visual prototype: it does not consume inventory materials or create a working cabin yet.",
   "tooltip.createaddon.station_marker": "STATION SIGN • Decorative marker; station naming and route stops are not implemented yet.",
   "item.createaddon.cableway_cabin": "Cableway Cabin",
-  "block.createaddon.cabin_launch_panel": "Cabin Launch Panel"
+  "block.createaddon.cabin_launch_panel": "Cabin Launch Panel",
+  "tooltip.createaddon.cableway_cabin": "CABLEWAY CABIN • Portable cabin blueprint item. Cabin data storage and launch-panel integration are still under development.",
+  "tooltip.createaddon.cabin_launch_panel": "CABIN LAUNCH PANEL • Planned cabin storage and route controls. The block is currently decorative and has no inventory or working controls."
 }
