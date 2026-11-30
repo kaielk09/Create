@@ -84,7 +84,7 @@ public final class CablewayLineController {
     /** Advance the line by one server tick. Returns an immutable cabin snapshot. */
     public synchronized Map<UUID, CabinSnapshot> tick() {
         double travelled = speed.tick();
-        if (state != State.RUNNING || Math.abs(travelled) < 1.0E-9) {
+        if (state == State.EMERGENCY_STOPPED || Math.abs(travelled) < 1.0E-9) {
             return snapshots();
         }
 
