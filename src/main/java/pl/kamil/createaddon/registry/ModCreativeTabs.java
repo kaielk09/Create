@@ -14,28 +14,28 @@ public final class ModCreativeTabs {
         .title(Component.translatable("itemGroup.createaddon.cableways"))
         .icon(() -> new ItemStack(ModBlocks.LINE_ANCHOR.get()))
         .displayItems((params, output) -> {
-            output.accept(ModBlocks.LINE_ANCHOR.get());
-            output.accept(ModBlocks.LINE_TERMINAL.get());
-            output.accept(ModItems.LINE_CONNECTOR.get());
-            output.accept(ModItems.CABLE_SPOOL.get());
-            output.accept(ModBlocks.CABLE.get());
-            output.accept(ModBlocks.SUPPORT.get());
-            output.accept(ModBlocks.ROLLER.get());
-            output.accept(ModBlocks.DRIVE.get());
-            output.accept(ModBlocks.STATION_PLATFORM.get());
-            output.accept(ModItems.STATION_MARKER.get());
-            output.accept(ModBlocks.CONTROL_PANEL.get());
-            output.accept(ModBlocks.EMERGENCY_STOP.get());
-            output.accept(ModItems.CABIN_BUILDER.get());
-            output.accept(ModItems.CABLEWAY_CABIN.get());
-            output.accept(ModBlocks.CABIN_LAUNCH_PANEL.get());
-            output.accept(ModBlocks.CABIN_MOUNT.get());
-            output.accept(ModBlocks.CABIN_FRAME.get());
-            output.accept(ModBlocks.CABIN_PANEL.get());
-            output.accept(ModBlocks.CABIN_GLASS.get());
-            output.accept(ModBlocks.CABIN_LIGHT.get());
-            output.accept(ModBlocks.CARGO_MOUNT.get());
-            output.accept(ModBlocks.CARGO_CONTAINER.get());
+            output.accept(new ItemStack(ModBlocks.LINE_ANCHOR.get(), 1));
+            output.accept(new ItemStack(ModBlocks.LINE_TERMINAL.get(), 1));
+            output.accept(new ItemStack(ModItems.LINE_CONNECTOR.get(), 1));
+            output.accept(new ItemStack(ModItems.CABLE_SPOOL.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABLE.get(), 1));
+            output.accept(new ItemStack(ModBlocks.SUPPORT.get(), 1));
+            output.accept(new ItemStack(ModBlocks.ROLLER.get(), 1));
+            output.accept(new ItemStack(ModBlocks.DRIVE.get(), 1));
+            output.accept(new ItemStack(ModBlocks.STATION_PLATFORM.get(), 1));
+            output.accept(new ItemStack(ModItems.STATION_MARKER.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CONTROL_PANEL.get(), 1));
+            output.accept(new ItemStack(ModBlocks.EMERGENCY_STOP.get(), 1));
+            output.accept(new ItemStack(ModItems.CABIN_BUILDER.get(), 1));
+            output.accept(new ItemStack(ModItems.CABLEWAY_CABIN.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABIN_LAUNCH_PANEL.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABIN_MOUNT.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABIN_FRAME.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABIN_PANEL.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABIN_GLASS.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CABIN_LIGHT.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CARGO_MOUNT.get(), 1));
+            output.accept(new ItemStack(ModBlocks.CARGO_CONTAINER.get(), 1));
         }).build());
     private ModCreativeTabs() {}
 }
