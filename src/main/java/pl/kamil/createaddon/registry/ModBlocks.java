@@ -7,6 +7,7 @@ import net.minecraft.world.level.material.MapColor;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import pl.kamil.createaddon.CreateAddon;
+import pl.kamil.createaddon.block.CabinLaunchPanelBlock;
 
 public final class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(CreateAddon.MOD_ID);
@@ -34,6 +35,7 @@ public final class ModBlocks {
     public static final DeferredBlock<Block> CABIN_LIGHT = BLOCKS.register("cabin_light", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).strength(0.3f).sound(SoundType.GLASS).lightLevel(state -> 15)));
     public static final DeferredBlock<Block> CARGO_MOUNT = BLOCKS.register("cargo_mount", () -> new Block(metal()));
     public static final DeferredBlock<Block> CARGO_CONTAINER = BLOCKS.register("cargo_container", () -> new Block(sturdy()));
+    public static final DeferredBlock<Block> CABIN_LAUNCH_PANEL = BLOCKS.register("cabin_launch_panel", CabinLaunchPanelBlock::new);
 
     private ModBlocks() {}
 }
