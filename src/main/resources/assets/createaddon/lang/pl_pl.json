@@ -38,8 +38,10 @@
   "tooltip.createaddon.cargo_container": "KONTENER • Czerwony panelowany kontener jako element własnego transportu towarów.",
   "tooltip.createaddon.line_connector": "ŁĄCZNIK • Narzędzie do wybierania końców trasy. Funkcja łączenia nie jest jeszcze zaimplementowana.",
   "tooltip.createaddon.cable_spool": "SZPULA • Item materiału liny do przyszłego budowania trasy. Nie zużywa jeszcze materiału.",
-  "tooltip.createaddon.cabin_builder": "KONSTRUKTOR WAGONIKÓW • Przedmiot do projektowania kabiny w wirtualnym edytorze. GUI jest planowane; aktualnie item nie otwiera edytora.",
+  "tooltip.createaddon.cabin_builder": "KONSTRUKTOR WAGONIKÓW • Kliknij prawym przyciskiem, aby otworzyć edytor projektu. To prototyp wizualny: nie zużywa materiałów z ekwipunku i nie tworzy jeszcze działającej kabiny.",
   "tooltip.createaddon.station_marker": "ZNAK STACJI • Dekoracyjny znacznik; nazwy stacji i przystanki nie są jeszcze wdrożone.",
   "item.createaddon.cableway_cabin": "Wagonik kolejki linowej",
-  "block.createaddon.cabin_launch_panel": "Panel uruchamiania wagonika"
+  "block.createaddon.cabin_launch_panel": "Panel uruchamiania wagonika",
+  "tooltip.createaddon.cableway_cabin": "WAGONIK KOLEJKI LINOWEJ • Przedmiot projektu kabiny. Zapisywanie projektu i obsługa panelu startowego są jeszcze w trakcie prac.",
+  "tooltip.createaddon.cabin_launch_panel": "PANEL URUCHAMIANIA WAGONIKA • Planowany magazyn kabiny i sterowanie trasą. Blok jest obecnie dekoracyjny i nie ma jeszcze ekwipunku ani działających przycisków."
 }
