@@ -3,6 +3,7 @@ package pl.kamil.createaddon;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.common.NeoForge;
 import pl.kamil.createaddon.registry.ModBlocks;
 import pl.kamil.createaddon.registry.ModCreativeTabs;
 import pl.kamil.createaddon.registry.ModItems;
@@ -18,5 +19,6 @@ public final class CreateAddon {
         ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
         ModCreativeTabs.TABS.register(modEventBus);
+        NeoForge.EVENT_BUS.register(AddonTooltips.class);
     }
 }
