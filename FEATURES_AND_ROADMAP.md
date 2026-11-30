@@ -82,3 +82,7 @@ This document tracks the intended full feature set. Items listed as planned are 
 - Never ship a feature with missing textures or model JSON.
 - Preserve registry IDs already used by existing worlds.
 - Keep configurable options and document known limitations.
+
+
+## Cabin construction redesign (new requirement)
+Cabins are to be created only through the virtual **Cableway Builder** blueprint GUI, not by manually placing cabin blocks. The editor uses inventory materials, a grid blueprint, a right-side inventory palette, and a **CREATE CABIN** action that consumes the exact materials and produces one **Cableway Cabin** item (stack size 1). That cabin is inserted into a new **Cabin Launch Panel** block. Its GUI has a cabin slot, **START**, **STOP**, and **REMOVE CABIN**; START requires a valid cable route, launches the cabin onto it, and it loops along the route. STOP halts safely; REMOVE returns the cabin item when stopped. Persistent data and server-side validation are mandatory. Details: see `CABIN_BUILDER_SPEC.md`. This is a design requirement, not yet implemented or tested.
