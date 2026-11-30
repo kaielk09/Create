@@ -29,7 +29,8 @@ The cabin workflow is being redesigned around a virtual inventory-based blueprin
 The pure Java simulation package lives in `pl.kamil.createaddon.cableway`:
 - `CablewayRouteGeometry`: validated multi-point paths, arc-length sampling, tangents, and configurable sag.
 - `CablewaySpeedController`: RPM conversion, speed limits, acceleration, braking, and emergency-stop state.
-- `CablewayLineController`: server-tick cabin progress, direction, terminal stops, and immutable snapshots.\n- `CablewayDriveBlockEntity`: reads the actual RPM from a Create kinetic network and exposes smoothed blocks-per-second / per-tick travel values.
+- `CablewayLineController`: server-tick cabin progress, direction, terminal stops, and immutable snapshots.
+- `CablewayDriveBlockEntity`: reads the actual RPM from a Create kinetic network and exposes smoothed blocks-per-second / per-tick travel values.
 
 Run the resource generator and audit before building:
 
