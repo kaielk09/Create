@@ -8,6 +8,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import pl.kamil.createaddon.CreateAddon;
 import pl.kamil.createaddon.block.CabinLaunchPanelBlock;
+import pl.kamil.createaddon.block.CablewayDriveBlock;
 
 public final class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(CreateAddon.MOD_ID);
@@ -24,7 +25,7 @@ public final class ModBlocks {
     public static final DeferredBlock<Block> CABLE = BLOCKS.register("cable", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(0.5f).sound(SoundType.METAL).noOcclusion()));
     public static final DeferredBlock<Block> SUPPORT = BLOCKS.register("support", () -> new Block(metal()));
     public static final DeferredBlock<Block> ROLLER = BLOCKS.register("roller", () -> new Block(metal()));
-    public static final DeferredBlock<Block> DRIVE = BLOCKS.register("drive", () -> new Block(metal()));
+    public static final DeferredBlock<CablewayDriveBlock> DRIVE = BLOCKS.register("drive", CablewayDriveBlock::new);
     public static final DeferredBlock<Block> CONTROL_PANEL = BLOCKS.register("control_panel", () -> new Block(metal()));
     public static final DeferredBlock<Block> EMERGENCY_STOP = BLOCKS.register("emergency_stop", () -> new Block(metal()));
     public static final DeferredBlock<Block> STATION_PLATFORM = BLOCKS.register("station_platform", () -> new Block(sturdy()));
