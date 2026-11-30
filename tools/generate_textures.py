@@ -45,12 +45,12 @@ PALETTES = {
 
 def png_rgba(pixels, width=SIZE, height=SIZE):
     raw = b"".join(
-        b"\\x00" + bytes(channel for pixel in pixels[y*width:(y+1)*width] for channel in pixel)
+        b"\x00" + bytes(channel for pixel in pixels[y*width:(y+1)*width] for channel in pixel)
         for y in range(height)
     )
     def chunk(tag, data):
         return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xffffffff)
-    return (b"\\x89PNG\\r\\n\\x1a\\n"
+    return (b"\x89PNG\r\n\x1a\n"
             + chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0))
             + chunk(b"IDAT", zlib.compress(raw, 9))
             + chunk(b"IEND", b""))
@@ -188,7 +188,7 @@ def paint(name, palette):
 
 def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 def main():
     (ROOT / "textures/block").mkdir(parents=True, exist_ok=True)
