@@ -1,4 +1,4 @@
-# Create Addon — Cableways
+# Create Cableways
 
 Addon for Minecraft **1.21.1**, **NeoForge 21.1.266**, **Create 6.0.10-280**, Java 21.
 
