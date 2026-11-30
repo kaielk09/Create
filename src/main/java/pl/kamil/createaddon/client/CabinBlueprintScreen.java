@@ -46,7 +46,7 @@ public final class CabinBlueprintScreen extends Screen {
     }
 
     @Override public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        renderBackground(g);
+        renderBackground(g, mouseX, mouseY, partialTick);
         g.fill(0,0,width,height,0xE8171D25);
         g.fill(8,8,width-8,height-8,0xE92B313B);
         g.fill(10,10,width-10,42,0xFF3B4654);
