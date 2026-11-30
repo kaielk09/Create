@@ -25,7 +25,7 @@
   "tooltip.createaddon.cable": "CABLE • Slim decorative steel cable model. Automatic cable stretching between anchors is not implemented yet.",
   "tooltip.createaddon.support": "TOWER • Use to build tall support pylons, crossbars, and cable spans. Industrial steel styling.",
   "tooltip.createaddon.roller": "ROLLER ASSEMBLY • Pulley detail for guiding cables over supports. Decorative block for now.",
-  "tooltip.createaddon.drive": "DRIVE STATION • Cableway drive housing. Create RPM/SU input and cabin movement are not implemented yet.",
+  "tooltip.createaddon.drive": "DRIVE STATION • Connect a vertical Create shaft to the top or bottom. The drive reads real Create RPM and converts it to a smoothed cable speed; route and cabin movement are not connected yet.",
   "tooltip.createaddon.control_panel": "OPERATOR PANEL • Markings suggest direction, start/stop, and speed controls. Controls are not functional yet.",
   "tooltip.createaddon.emergency_stop": "EMERGENCY STOP • Red button on a high-visibility yellow base. Decorative for now; it does not stop a cabin yet.",
   "tooltip.createaddon.station_platform": "PLATFORM • Build your boarding platform, edge trims, and station entrance.",
