@@ -1,0 +1,4 @@
+{
+ "parent":"minecraft:item/generated",
+ "textures":{"layer0":"createaddon:item/cableway_cabin"}
+}
