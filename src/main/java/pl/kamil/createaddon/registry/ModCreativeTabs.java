@@ -27,6 +27,8 @@ public final class ModCreativeTabs {
             output.accept(ModBlocks.CONTROL_PANEL.get());
             output.accept(ModBlocks.EMERGENCY_STOP.get());
             output.accept(ModItems.CABIN_BUILDER.get());
+            output.accept(ModItems.CABLEWAY_CABIN.get());
+            output.accept(ModBlocks.CABIN_LAUNCH_PANEL.get());
             output.accept(ModBlocks.CABIN_MOUNT.get());
             output.accept(ModBlocks.CABIN_FRAME.get());
             output.accept(ModBlocks.CABIN_PANEL.get());
