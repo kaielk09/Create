@@ -19,6 +19,10 @@ jobs:
           java-version: '21'
           distribution: temurin
       - uses: gradle/actions/setup-gradle@v4
+      - name: Generate custom textures and models
+        run: python tools/generate_textures.py
+      - name: Audit resources
+        run: python tools/check_assets.py
       - name: Build mod
         run: gradle build --no-daemon
       - name: Upload mod jar
