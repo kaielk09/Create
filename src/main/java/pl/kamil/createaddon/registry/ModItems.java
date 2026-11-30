@@ -21,6 +21,7 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> CONTROL_PANEL_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CONTROL_PANEL);
     public static final DeferredItem<BlockItem> EMERGENCY_STOP_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.EMERGENCY_STOP);
     public static final DeferredItem<BlockItem> STATION_PLATFORM_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.STATION_PLATFORM);
+    public static final DeferredItem<BlockItem> CABIN_LAUNCH_PANEL_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CABIN_LAUNCH_PANEL);
     public static final DeferredItem<BlockItem> CABIN_MOUNT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CABIN_MOUNT);
     public static final DeferredItem<BlockItem> CABIN_FRAME_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CABIN_FRAME);
     public static final DeferredItem<BlockItem> CABIN_PANEL_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CABIN_PANEL);
