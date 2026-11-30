@@ -3,17 +3,22 @@ name: Gradle build
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '*.jar'
+      - 'build/**'
   pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
@@ -25,9 +30,26 @@ jobs:
         run: python tools/check_assets.py
       - name: Build mod
         run: gradle build --no-daemon
-      - name: Upload mod jar
+      - name: Copy newest JAR into repository root
+        run: |
+          set -e
+          JAR="$(find build/libs -maxdepth 1 -name '*.jar' ! -name '*-sources.jar' ! -name '*-javadoc.jar' | head -n 1)"
+          test -n "$JAR"
+          cp "$JAR" createcableways.jar
+      - name: Commit newest JAR to main folder
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add createcableways.jar
+          if git diff --cached --quiet; then
+            echo "JAR unchanged; no commit needed."
+          else
+            git commit -m "Update compiled mod JAR"
+            git push
+          fi
+      - name: Upload mod JAR as artifact too
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: create-addon-jars
-          path: build/libs/*.jar
+          path: createcableways.jar
