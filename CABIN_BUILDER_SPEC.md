@@ -40,3 +40,12 @@ Cabins are no longer built by placing cabin blocks directly in the world. Player
 
 ## Status
 This is the agreed mechanic/design specification. It is not marked implemented until code is written, the mod compiles, and it has been tested in-game.
+
+
+## Implementation update (prototype)
+- Added `CabinBlueprintScreen`: fullscreen grid and clickable material palette prototype. It currently uses a sample palette and client-only grid; CREATE CABIN deliberately reports that crafting is not server-connected, so it does not mint or consume items.
+- Added `CablewayBuilderItem` and `CablewayCabinItem` classes and registered Cableway Cabin as a stack-size-one item.
+- Added and registered `CabinLaunchPanelBlock` as a basic block, plus its blockstate/model and dedicated PNG textures.
+- Added dedicated item texture for Cableway Cabin.
+- Not implemented yet: opening the screen from right-click (client event wiring), true inventory palette, saved blueprint data, server-side material consumption, block-entity slot/UI for the panel, START/STOP behavior, route graph and movement/looping.
+- This is partial code work and not yet compile/game-tested. The editor class is not yet hooked to the builder item.
