@@ -7,10 +7,10 @@ import java.util.Objects;
 /**
  * Immutable geometry for a cableway route.
  *
- * <p>Points are world-space coordinates. Each pair of adjacent points forms a
- * span. A small parabolic drop is applied to each span to make the cable look
- * tensioned instead of perfectly straight. The same sampler can be used for
- * cable rendering and cabin positioning so both follow exactly the same path.</p>
+ * <p>Points are world-space coordinates. Each adjacent pair forms a span.
+ * A parabolic drop is applied to each span to model cable sag. Span lengths
+ * are cached at construction so per-tick cabin sampling does not repeatedly
+ * resample every segment.</p>
  */
 public final class CablewayRouteGeometry {
     private static final int LENGTH_SAMPLES_PER_SPAN = 32;
@@ -35,12 +35,14 @@ public final class CablewayRouteGeometry {
         }
 
         public double length() {
-            return Math.sqrt(x * x + y * y + z * z);
+            return Math.hypot(Math.hypot(x, y), z);
         }
 
         public Point normalize() {
             double length = length();
-            return length < 1.0E-9 ? new Point(0, 0, 0) : scale(1.0 / length);
+            return !Double.isFinite(length) || length < 1.0E-9
+                ? new Point(0, 0, 0)
+                : scale(1.0 / length);
         }
 
         public static Point lerp(Point from, Point to, double amount) {
@@ -51,6 +53,8 @@ public final class CablewayRouteGeometry {
 
     private final List<Point> nodes;
     private final double sag;
+    private final double[] spanLengths;
+    private final double[] cumulativeLengths;
     private final double length;
 
     public CablewayRouteGeometry(List<Point> nodes, double sag) {
@@ -74,10 +78,18 @@ public final class CablewayRouteGeometry {
 
         this.nodes = List.copyOf(copy);
         this.sag = sag;
-        this.length = calculateLength();
-        if (!Double.isFinite(length) || length < 0.01) {
+        this.spanLengths = new double[copy.size() - 1];
+        this.cumulativeLengths = new double[copy.size()];
+        double total = 0;
+        for (int i = 0; i < spanLengths.length; i++) {
+            spanLengths[i] = calculateSpanLength(i);
+            total += spanLengths[i];
+            cumulativeLengths[i + 1] = total;
+        }
+        if (!Double.isFinite(total) || total < 0.01) {
             throw new IllegalArgumentException("Route length is too small");
         }
+        this.length = total;
     }
 
     public List<Point> nodes() {
@@ -95,17 +107,10 @@ public final class CablewayRouteGeometry {
     /** Samples the route using normalized progress in the inclusive range 0..1. */
     public Point pointAt(double progress) {
         double target = clamp(progress, 0, 1) * length;
-        double travelled = 0;
-
-        for (int span = 0; span < nodes.size() - 1; span++) {
-            double spanLength = spanLength(span);
-            if (target <= travelled + spanLength || span == nodes.size() - 2) {
-                double local = spanLength < 1.0E-9 ? 0 : (target - travelled) / spanLength;
-                return pointOnSpan(span, clamp(local, 0, 1));
-            }
-            travelled += spanLength;
-        }
-        return nodes.get(nodes.size() - 1);
+        int span = findSpan(target);
+        double spanStart = cumulativeLengths[span];
+        double local = (target - spanStart) / spanLengths[span];
+        return pointOnSpan(span, clamp(local, 0, 1));
     }
 
     /** Returns the normalized direction of travel at the requested progress. */
@@ -116,6 +121,20 @@ public final class CablewayRouteGeometry {
         return after.subtract(before).normalize();
     }
 
+    private int findSpan(double distance) {
+        int low = 0;
+        int high = spanLengths.length - 1;
+        while (low < high) {
+            int middle = (low + high) >>> 1;
+            if (distance <= cumulativeLengths[middle + 1]) {
+                high = middle;
+            } else {
+                low = middle + 1;
+            }
+        }
+        return low;
+    }
+
     private Point pointOnSpan(int span, double t) {
         Point from = nodes.get(span);
         Point to = nodes.get(span + 1);
@@ -124,21 +143,13 @@ public final class CablewayRouteGeometry {
         return new Point(base.x(), base.y() - drop, base.z());
     }
 
-    private double spanLength(int span) {
+    private double calculateSpanLength(int span) {
         double result = 0;
         Point previous = pointOnSpan(span, 0);
         for (int i = 1; i <= LENGTH_SAMPLES_PER_SPAN; i++) {
             Point current = pointOnSpan(span, i / (double) LENGTH_SAMPLES_PER_SPAN);
             result += current.subtract(previous).length();
             previous = current;
-        }
-        return result;
-    }
-
-    private double calculateLength() {
-        double result = 0;
-        for (int i = 0; i < nodes.size() - 1; i++) {
-            result += spanLength(i);
         }
         return result;
     }
