@@ -29,6 +29,21 @@ class CablewaySimulationTest {
         assertEquals(70.0, route.pointAt(1).y(), 0.001);
     }
 
+
+    @Test
+    void multiSpanRouteSamplesAcrossJunctions() {
+        CablewayRouteGeometry route = new CablewayRouteGeometry(
+            java.util.List.of(new CablewayRouteGeometry.Point(0, 64, 0),
+                              new CablewayRouteGeometry.Point(10, 64, 0),
+                              new CablewayRouteGeometry.Point(10, 64, 10)), 0);
+
+        assertEquals(20.0, route.length(), 0.03);
+        assertEquals(10.0, route.pointAt(0.5).x(), 0.02);
+        assertEquals(5.0, route.pointAt(0.75).z(), 0.02);
+        assertEquals(0.0, route.pointAt(-1).x(), 0.001);
+        assertEquals(10.0, route.pointAt(2).z(), 0.001);
+    }
+
     @Test
     void rejectsInvalidRouteInput() {
         assertThrows(IllegalArgumentException.class, () ->
