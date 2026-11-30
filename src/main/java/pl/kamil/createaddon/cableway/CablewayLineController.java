@@ -33,7 +33,7 @@ public final class CablewayLineController {
     }
 
     public synchronized boolean addCabin(UUID cabinId, double progress) {
-        if (cabinId == null || cabins.containsKey(cabinId) || cabins.size() >= 64) {
+        if (cabinId == null || !Double.isFinite(progress) || cabins.containsKey(cabinId) || cabins.size() >= 64) {
             return false;
         }
         cabins.put(cabinId, clamp(progress, 0, 1));
@@ -125,6 +125,7 @@ public final class CablewayLineController {
     }
 
     private static double clamp(double value, double min, double max) {
+        if (!Double.isFinite(value)) return min;
         return Math.max(min, Math.min(max, value));
     }
 }
