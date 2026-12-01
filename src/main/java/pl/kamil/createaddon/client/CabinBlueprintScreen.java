@@ -40,7 +40,7 @@ public final class CabinBlueprintScreen extends Screen {
         addRenderableWidget(net.minecraft.client.gui.components.Button.builder(
             Component.literal("CLEAR"), b -> blueprint.clear())
             .bounds(164, height - 42, 70, 24).build());
-        addRenderableableWidget(net.minecraft.client.gui.components.Button.builder(
+        addRenderableWidget(net.minecraft.client.gui.components.Button.builder(
             Component.literal("DONE"), b -> onClose()).bounds(width - 92, height - 42, 74, 24).build());
     }
 
